@@ -557,6 +557,9 @@ def server(akar):
                 if any(t["name"] == nama for t in ALAT_TAMBAHAN):
                     kirim({"jsonrpc": "2.0", "id": mid, "result": alat_tambahan(nama, a, akar)})
                 else:
+                    # Uji adaGENTIC 22 Des: model menulis max_size: 1280 (satu angka) → DeskDive menolak. Ramah: n → [n, n].
+                    if nama == "desktop_observe" and isinstance(a.get("max_size"), (int, float)):
+                        a = {**a, "max_size": [int(a["max_size"]), int(a["max_size"])]}
                     r = klien().alat(nama, a)
                     if paused(r):
                         s = status_sesi() or {}
