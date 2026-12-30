@@ -1,4 +1,4 @@
-# Kendali Desktop — adaLOCAL
+# DeskDive — adaLOCAL
 
 AI adaCODE bisa **melihat layar dan mengoperasikan app desktop apa pun** di komputermu (klik, ketik, seret),
 diperintah dari chat **adaGENTIC** di web atau HP. Mesinnya [DeskDive](https://github.com/lymvista/DeskDive)
@@ -24,7 +24,7 @@ diperintah dari chat **adaGENTIC** di web atau HP. Mesinnya [DeskDive](https://g
 |---|---|
 | `adacode.json` | manifes katalog (unduh DeskDive v0.4.2 + cek SHA-256, venv, pembungkus MCP) |
 | `adalocal_mcp.py` | pembungkus MCP (Python, hanya pustaka standar) |
-| `kendali-desktop.png`, `gambar.jpg` | ikon & gambar kartu |
+| `deskdive.png`, `gambar.jpg` | ikon & gambar kartu |
 
 ## Alat MCP
 `desktop_observe`, `desktop_act`, `overlay_annotate`, `session_status`, `session_stop` (dari DeskDive) ·

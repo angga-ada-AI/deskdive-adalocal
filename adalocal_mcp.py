@@ -1,4 +1,4 @@
-"""Pembungkus MCP adaLOCAL "Kendali Desktop" (DeskDive) — hanya pustaka standar Python.
+"""Pembungkus MCP adaLOCAL "DeskDive" — hanya pustaka standar Python.
 
 Ditulis ke folder app oleh aksi `tulis` pemasang. Dijalankan adaCODE App SATU PROSES PER PANGGILAN
 (`mcp_klien.rs`), jadi keadaan yang harus bertahan disimpan di DAEMON DeskDive (sesi & envelope tetap sah antar
